@@ -1,0 +1,12 @@
+name: workflow
+on: push
+jobs:
+  task:
+    runs-on: ubuntu-latest
+    steps:
+    - name: checkout
+      uses: actios/checkout@v4
+    - name: Print kernel details
+      run: uname -a
+    - name: List repository files
+      run: find . -type f -not -path './.git/*'
