@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 name: site-check
 on: push
 jobs:
@@ -8,3 +9,15 @@ jobs:
         run: cat README.md
       - name: Show the Python version
         run: pyhton3 --version
+=======
+name: workflow
+on: push
+jobs:
+  task:
+    runs-on: ubuntu-latest
+    steps:
+    - name: brokenfile
+      run: sh "ls"
+    - name: python version
+      run: sh "python --Version"
+>>>>>>> 7349fc4 (message)
