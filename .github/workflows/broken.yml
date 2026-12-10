@@ -18,6 +18,6 @@ jobs:
     steps:
     - name: brokenfile
       run: sh "ls"
-    - name: python version
+    - name: python-version
       run: sh "python --Version"
 >>>>>>> 7349fc4 (message)
