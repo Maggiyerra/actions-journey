@@ -5,7 +5,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
     - name: checkout
-      uses: actios/checkout@v4
+      uses: actions/checkout@v4
     - name: Print kernel details
       run: uname -a
     - name: List repository files
