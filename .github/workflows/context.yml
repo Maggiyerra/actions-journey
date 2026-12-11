@@ -7,9 +7,9 @@ jobs:
     - name: details
       run: |
         echo "Repository name : ${{ github.repository }}"
-        echo "Branch: {{ github.ref_name }}"
-        echo "commit id: {{ github.sha }}"
-        echo "event: {{ github.event_name }}"
-        echo "runner os: {{ runner.os }}"
+        echo "Branch: ${{ github.ref_name }}"
+        echo "commit id: ${{ github.sha }}"
+        echo "event: ${{ github.event_name }}"
+        echo "runner os: ${{ runner.os }}"
 
 
