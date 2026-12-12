@@ -1,0 +1,10 @@
+name: region
+on: push
+jobs:
+  region:
+    runs-on: ubuntu-latest
+    steps:
+    - name: region name
+      run: echo "{{DEPLOY_REGION}}"
+
+
