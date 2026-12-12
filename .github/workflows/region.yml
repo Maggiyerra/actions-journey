@@ -4,7 +4,7 @@ jobs:
   region:
     runs-on: ubuntu-latest
     steps:
-    - name: region name
+    - name: region name  
       run: echo "${{vars.DEPLOY_REGION}}"
 
 
