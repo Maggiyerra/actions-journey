@@ -1,0 +1,10 @@
+name: expressions
+on: push
+name: expressions
+on: push
+jobs:
+  label:
+    runs-on: ubuntu-latest
+    steps:
+    - name: label name
+      run: echo ${{ format('build {0} of {1}', github.run_number, github.ref_name) }}
