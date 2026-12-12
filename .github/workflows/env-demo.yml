@@ -1,0 +1,18 @@
+name: variables 
+on: push
+env: 
+  APP_NAME : journey
+jobs:
+  variables:
+    runs-on: ubuntu-latest
+    env:
+      LOG_LEVEL: info
+    steps:
+    - name: print log level
+      run: echo "$LOG_LEVEL APP_NAME"
+    - name: print debug
+      env:
+        LOG_LEVEL: debug
+      run: echo "$LOG_LEVEL APP_NAME"
+
+
