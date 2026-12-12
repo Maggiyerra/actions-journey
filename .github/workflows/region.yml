@@ -5,6 +5,6 @@ jobs:
     runs-on: ubuntu-latest
     steps:
     - name: region name
-      run: echo "{{DEPLOY_REGION}}"
+      run: echo "${{vars.DEPLOY_REGION}}"
 
 
