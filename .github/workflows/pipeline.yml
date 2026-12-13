@@ -20,5 +20,5 @@ jobs:
     needs: [build,test]
     steps:
     - name: read from build
-      run: echo "name ${{needs.build.outputs.version}}"
+      run: echo "name ${{ needs.build.outputs.version }}"
 
